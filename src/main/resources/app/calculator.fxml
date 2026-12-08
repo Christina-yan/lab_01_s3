@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="app.calculator.CalculatorController"
+            prefWidth="320" prefHeight="480">
+    <top>
+        <VBox spacing="4" style="-fx-padding: 8;">
+            <TextField fx:id="display" editable="true" alignment="CENTER_RIGHT"
+                       style="-fx-font-size: 28px; -fx-font-family: monospace;"
+                       text="0"/>
+            <Label fx:id="errorLabel" textFill="red" style="-fx-font-size: 12px;"/>
+        </VBox>
+    </top>
+    <center>
+        <GridPane hgap="4" vgap="4" style="-fx-padding: 8;">
+            <columnConstraints>
+                <ColumnConstraints percentWidth="25"/><ColumnConstraints percentWidth="25"/>
+                <ColumnConstraints percentWidth="25"/><ColumnConstraints percentWidth="25"/>
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints percentHeight="20"/><RowConstraints percentHeight="20"/>
+                <RowConstraints percentHeight="20"/><RowConstraints percentHeight="20"/>
+                <RowConstraints percentHeight="20"/>
+            </rowConstraints>
+
+            <Button text="C"  onAction="#onClear"    maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <Button text="."  onAction="#onDot"      maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <Button text="/"  onAction="#onOperator" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+
+            <Button text="7" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <Button text="8" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            <Button text="9" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+            <Button text="*" onAction="#onOperator" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+            <Button text="4" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <Button text="5" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            <Button text="6" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+            <Button text="-" onAction="#onOperator" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="2" GridPane.columnIndex="3"/>
+
+            <Button text="1" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <Button text="2" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            <Button text="3" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+            <Button text="+" onAction="#onOperator" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="3" GridPane.columnIndex="3"/>
+
+            <Button text="0" onAction="#onDigit" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+            <Button text="=" onAction="#onEquals" maxWidth="Infinity" maxHeight="Infinity" GridPane.rowIndex="4" GridPane.columnIndex="2" GridPane.columnSpan="2"/>
+        </GridPane>
+    </center>
+</BorderPane>
