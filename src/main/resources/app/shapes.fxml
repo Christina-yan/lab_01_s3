@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="app.shapes.ShapesController"
+            prefWidth="800" prefHeight="600">
+    <top>
+        <HBox spacing="10" style="-fx-padding: 10; -fx-background-color: #f0f0f0;">
+            <Button text="Добавить прямоугольник" onAction="#onAddRectangle"/>
+            <Button text="Добавить круг" onAction="#onAddCircle"/>
+        </HBox>
+    </top>
+    <center>
+        <Pane fx:id="canvasPane"
+              style="-fx-background-color: white;"
+              onMousePressed="#onCanvasPressed"
+              onMouseDragged="#onCanvasDragged"
+              onMouseReleased="#onCanvasReleased"/>
+    </center>
+</BorderPane>
