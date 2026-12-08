@@ -1,6 +1,7 @@
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
+!src/main/**/out/
 !**/src/test/**/out/
 .kotlin
 
@@ -14,6 +15,7 @@ out/
 .sts4-cache
 bin/
 !**/src/main/**/bin/
+!src/main/**/bin/
 !**/src/test/**/bin/
 
 ### NetBeans ###
@@ -35,3 +37,5 @@ bin/
 *.jar
 out/
 dist/
+dist/
+target/
